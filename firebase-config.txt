@@ -1,0 +1,5 @@
+Firebase sozlamalari / настройки Firebase
+
+Bu matnni butunlay o‘chiring va o‘rniga Firebase bergan firebaseConfig ni qo‘ying.
+Удалите весь этот текст и вставьте сюда firebaseConfig из Firebase.
+(Project settings -> Your apps -> SDK setup and configuration -> Config)

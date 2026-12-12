@@ -1,5 +1,9 @@
-Firebase sozlamalari / настройки Firebase
-
-Bu matnni butunlay o‘chiring va o‘rniga Firebase bergan firebaseConfig ni qo‘ying.
-Удалите весь этот текст и вставьте сюда firebaseConfig из Firebase.
-(Project settings -> Your apps -> SDK setup and configuration -> Config)
+const firebaseConfig = {
+  apiKey: "AIzaSyAv8hvvy9xGxMCjiMj3FCMfG9grEyi1wOs",
+  authDomain: "muhammad-e070a.firebaseapp.com",
+  databaseURL: "https://muhammad-e070a-default-rtdb.firebaseio.com",
+  projectId: "muhammad-e070a",
+  storageBucket: "muhammad-e070a.firebasestorage.app",
+  messagingSenderId: "611278635229",
+  appId: "1:611278635229:web:c1e55bd2ded4ebe81cdb34"
+};
